@@ -2,25 +2,42 @@
 
 ## Problem and person
 
-The supplied report describes a photocopy shop in Guru Nanak Dev Colony, Bhalswa Dairy, Delhi.
-It identifies Sharma Photocopy & Printing Centre and operator Rajesh Kumar.
-The reported problem is estimating completion times when several orders arrive together.
-Job size, work type and occupied equipment can affect the estimate.
-The proposed tool calculates queue delay and processing time separately.
+The problem is estimating waiting time at Sharma Photocopy & Printing Centre in Bhalswa Dairy, Delhi.
+The shop owner, Rajesh Kumar, handles printing, photocopying and binding orders.
+When several customers arrive together, estimating completion times becomes difficult.
+Page count, job type and available equipment affect processing time.
+The proposed tool estimates queue delay and processing time separately.
 
 ## Existing approaches
 
-1. The reported approach is to estimate from page count and job type. It is quick, but the interview notes suggest that pending work can change the estimate.
-2. A handwritten queue is another approach to evaluate. It can show order of arrival, but calculating completion times still requires estimates for each job. Confirm whether the shop uses this approach.
+### 1. Manual time estimation
+
+The shopkeeper estimates completion time using page count and job type.
+
+This is quick, but multiple pending orders can make the estimate difficult to calculate.
+
+### 2. Handwritten queue register
+
+A handwritten register can record orders in arrival order.
+
+It helps track pending orders, but calculating each customer's waiting time still requires manual estimation.
+
+The proposed tool calculates estimated waiting time using job sizes and available stations.
 
 ## Sources
 
+### 1. Python statistics documentation
+
 [Python statistics documentation](https://docs.python.org/3/library/statistics.html)
-The documentation describes mean and median.
-It notes that the mean is sensitive to outliers.
-The estimator uses median seconds per page for each job type.
+
+The documentation explains mean and median.
+It discusses the effect of outliers on the mean.
+I used the median to estimate processing time per page.
+
+### 2. Python heapq documentation
 
 [Python heapq documentation](https://docs.python.org/3/library/heapq.html)
-The documentation explains min-heaps.
-A min-heap exposes the smallest available value.
-The estimator uses it to select the earliest available service station.
+
+The documentation explains how a min-heap works.
+A min-heap makes the smallest value available quickly.
+The tool uses it to find the earliest available station.
