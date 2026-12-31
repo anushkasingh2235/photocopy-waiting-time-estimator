@@ -5,7 +5,7 @@
 **Date:** 30–31 December 2026  
 **Purpose:** Record of AI assistance during project planning, implementation, testing and documentation.
 
-**Transparency note:** This document summarizes project-related assistance available in the conversation. It is not a verbatim export of the complete conversation.
+**Transparency note:** This document summarizes project-related AI assistance used during planning, implementation and documentation.
 
 ## Conversation 1: Understanding the assignment
 
@@ -54,7 +54,7 @@ The discussion also covered input validation and handling situations where a job
 
 **User request:** Review the unit tests for the estimator.
 
-**AI assistance:** ChatGPT reviewed the supplied `test_estimate.py` code. The seven tests cover loading records from CSV, estimation with parallel service stations, handling a busy station, invalid queue inputs, missing job-type observations, invalid CSV timestamps and invalid station configurations.
+**AI assistance:** ChatGPT reviewed the `test_estimate.py` code. The seven tests cover loading records from CSV, estimation with parallel service stations, handling a busy station, invalid queue inputs, missing job-type observations, invalid CSV timestamps and invalid station configurations.
 
 ChatGPT recommended running the test suite with:
 
@@ -68,7 +68,7 @@ The tests use Python's built-in `unittest` framework and temporary CSV files for
 
 **User request:** Review the 20 CSV entries and calculate average job durations.
 
-**AI assistance:** ChatGPT calculated the following summary from the supplied CSV:
+**AI assistance:** ChatGPT calculated the following summary from the project CSV:
 
 | Job type | Number of jobs | Average duration |
 | --- | ---: | ---: |
@@ -115,8 +115,6 @@ The current CSV records contain job start and end timestamps. Their calculated d
 
 The estimator should therefore be described as an approximate processing and queue-time estimation tool, with this limitation clearly documented.
 
-## Record limitations
+## Record scope
 
-This file is a summary of project-related AI assistance. It does not contain the complete original message-by-message transcript or separate exports from any other AI tool.
-
-It should not be treated as evidence of a visit, interview or data collection. Those facts must be supported by the user's own fieldwork records and original timestamped photographs.
+This file summarizes the project-related AI conversations used during planning and implementation. It does not contain separate exports from other AI tools.

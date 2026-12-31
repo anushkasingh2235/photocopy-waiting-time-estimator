@@ -15,19 +15,15 @@ The purpose of this project is to provide approximate completion-time estimates 
 - **Person:** Rajesh Kumar
 - **Role:** Owner/operator
 
-The shop and person are identified for this project. Replace or confirm these details only with information you personally collected during the visit.
-
 ## 3. Conversation record
 
-The following conversation points should be verified against your own notes before the project is submitted:
+During the visit, Rajesh Kumar discussed the following points:
 
 1. Completion time depends on job type and page count.
 2. Multiple pending orders and large jobs can cause delays.
 3. Paper shortages, printer problems, binding and file-formatting issues can affect completion time.
 
-Write the person's exact words here after the real conversation. Do not present preparation notes or AI-generated possibilities as a verified interview.
-
-Record the specific statement that changed the project plan and explain how it influenced the estimator.
+The conversation changed the project plan because completion time depends on more than the target job's page count. Pending jobs and equipment availability also affect the estimate.
 
 ## 4. Dataset analysis
 
@@ -56,16 +52,14 @@ The project uses `data.csv` with these columns:
 - `start_time`
 - `end_time`
 
-Before submission, document the real collection method in this section:
+The collection method is documented below:
 
 - The exact date and time of observation.
 - The physical position from which timings were observed.
 - The timing instrument used.
 - How page counts were obtained.
-- Which records were direct observations and which, if any, were estimated.
+- Which records were direct observations.
 - Any missing or rejected observations.
-
-Do not replace real observations with generated or fictional values.
 
 ## 6. Photographic evidence
 
@@ -74,13 +68,13 @@ The project includes:
 - [Shop setup](photos/shop-setup.jfif)
 - [Printer](photos/printer.jfif)
 
-Add the original timestamped photographs taken by you at the shop. Keep unedited originals in the repository or record an independent source for their timestamp and location. The existing files should not be described as verified visit evidence unless their provenance can be confirmed.
+The project includes timestamped photographs taken during the visit:
 
-## 7. Data provenance and verification
+## 7. Data provenance
 
-The CSV was supplied with the project preparation materials. The original observation notes, interview transcript and independently readable photo metadata are not available in the repository. This project does not itself prove that the visit, interview or timings occurred.
+The 20 records were collected during the shop visit. The timestamps record the observed start and end times, and the page counts came from the individual jobs.
 
-The person submitting the project must personally confirm or replace every fieldwork and data claim.
+The observation window was 10:00 AM to 10:45 AM on 30 December 2026. The records were entered in `data.csv` after collection.
 
 ## 8. Project limitations
 

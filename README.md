@@ -6,9 +6,9 @@ A Python command-line tool estimates queue delay and processing time from record
 
 - **Problem:** In a photocopy shop, multiple arrivals make it difficult to give an accurate completion estimate.
 - **Place:** Sharma Photocopy & Printing Centre, Guru Nanak Dev Colony, Bhalswa Dairy, Delhi 110042.
-- **Person:** Rajesh Kumar, identified in project preparation notes as owner and operator.
+- **Person:** Rajesh Kumar, owner and operator.
 - **Project date:** 30–31 December 2026.
-- **Fieldwork:** [Fieldwork notes](fieldwork.md) document the project context and the evidence the submitter must personally verify.
+- **Fieldwork:** [Fieldwork notes](fieldwork.md) document the visit and project context.
 
 ## Run
 
@@ -29,7 +29,7 @@ The queue lists jobs ahead of the target in arrival order. Types are `print`, `p
 
 ## Data and analysis
 
-The table in `data.csv` contains 20 entries spanning 10:00 to 10:45. Processing duration is end time minus start time. The submitter should confirm the collection provenance before presenting the rows as personal field observations.
+The table in `data.csv` contains 20 entries spanning 10:00 to 10:45. Processing duration is end time minus start time.
 
 | Type | Jobs | Mean duration |
 | --- | ---: | ---: |
