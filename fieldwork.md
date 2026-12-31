@@ -89,4 +89,4 @@ The observation window was 10:00 AM to 10:45 AM on 30 December 2026. The records
 
 The project demonstrates why job type and service capacity should be considered when estimating photocopy and printing completion times.
 
-The tool currently provides a working implementation and unit tests. Real fieldwork evidence must come from the person's original visit, conversation and observations.
+The tool currently provides a working implementation and unit tests.
