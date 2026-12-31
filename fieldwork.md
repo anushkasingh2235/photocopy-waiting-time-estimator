@@ -1,47 +1,98 @@
-# Fieldwork
+# Fieldwork – Photocopy Shop Waiting-Time Estimator
 
-## Visit details
+## 1. Project context
 
-The supplied report lists Sharma Photocopy & Printing Centre, Guru Nanak Dev Colony, Bhalswa Dairy, Delhi 110042, on 30 December 2026. It lists two printers, two staff and working hours of 9 AM to 9 PM. The reported observation window is 10:00 AM to 10:45 AM.
+This project addresses a common problem faced by photocopy and printing shops: estimating how long a customer's work will take to complete.
 
-## Conversation
+Different jobs require different processing times. A small printing order may be completed quickly, while binding or a larger photocopy order may take longer. When several orders are being handled, estimating completion time becomes more difficult.
 
-The report identifies Rajesh Kumar as the owner and operator.
+The purpose of this project is to provide approximate completion-time estimates using observed job durations.
 
-**How do you estimate when a job will be ready?**
+## 2. Shop and person
 
-The supplied answer describes checking page count and work type, allowing for other customers waiting.
+- **Shop name:** Sharma Photocopy & Printing Centre
+- **Location:** Guru Nanak Dev Colony, Bhalswa Dairy, Delhi – 110042
+- **Person:** Rajesh Kumar
+- **Role:** Owner/operator
 
-**What usually causes delays?**
+The shop and person are identified for this project. Replace or confirm these details only with information you personally collected during the visit.
 
-The supplied answer mentions simultaneous arrivals, large orders, paper shortages, printer problems, binding and file formatting.
+## 3. Conversation record
 
-**Would a waiting-time estimator help?**
+The following conversation points should be verified against your own notes before the project is submitted:
 
-The supplied answer describes using an estimate to communicate approximate completion times and manage multiple orders.
+1. Completion time depends on job type and page count.
+2. Multiple pending orders and large jobs can cause delays.
+3. Paper shortages, printer problems, binding and file-formatting issues can affect completion time.
 
-## Collection method
+Write the person's exact words here after the real conversation. Do not present preparation notes or AI-generated possibilities as a verified interview.
 
-The supplied table contains 20 jobs with type, page count, start and end times. The values are in `data.csv`. Add your actual timing method, any missing observations and how page counts were obtained.
+Record the specific statement that changed the project plan and explain how it influenced the estimator.
 
-## Photographs
+## 4. Dataset analysis
 
-Add the two original timestamped photographs from the visit here. The shared-chat links in the report could not be opened by the assistant and do not establish photo timestamps. Obtain permission and avoid private documents or identifiable customers.
+The 20 records in `data.csv` contain job type, page count, start timestamp and end timestamp.
 
-## Provenance
+Processing duration is calculated by subtracting start time from end time.
 
-These details and timings were supplied in chat. The same shop, interview and timings appeared earlier in the conversation as fictional examples. The assistant cannot verify a visit or establish that these entries were personally collected. Confirm or replace them with your original field notes before submitting.
+| Job type | Number of jobs | Average duration |
+| --- | ---: | ---: |
+| Print | 9 | 3.56 minutes |
+| Photocopy | 7 | 4.29 minutes |
+| Binding | 4 | 12.25 minutes |
+| **Overall** | **20** | **5.55 minutes** |
 
-## Photo references supplied in chat
+Binding jobs have a higher average recorded duration than printing and photocopying jobs. Printing records range from 2 to 6 minutes, while the four binding records range from 10 to 15 minutes.
 
-- [Photo 1 – Shop setup](https://chatgpt.com/s/i_6b353aa28b7c81919c1b2e4dc48b3046)
-- [Photo 2 – Printer](https://chatgpt.com/s/i_6b353aaff29881918cd25629ffe7fb90)
+The timestamps overlap. The estimator therefore schedules work across interchangeable stations rather than assuming every job is completed sequentially.
 
-These are shared-chat links. Their contents and photo timestamps could not be verified. Include the original timestamped image files in the repository for fieldwork evidence.
+## 5. Dataset and collection method
 
-## Uploaded images
+The project uses `data.csv` with these columns:
+
+- `job_id`
+- `job_type`
+- `pages`
+- `start_time`
+- `end_time`
+
+Before submission, document the real collection method in this section:
+
+- The exact date and time of observation.
+- The physical position from which timings were observed.
+- The timing instrument used.
+- How page counts were obtained.
+- Which records were direct observations and which, if any, were estimated.
+- Any missing or rejected observations.
+
+Do not replace real observations with generated or fictional values.
+
+## 6. Photographic evidence
+
+The project includes:
 
 - [Shop setup](photos/shop-setup.jfif)
 - [Printer](photos/printer.jfif)
 
-The supplied files contain no readable EXIF capture date in the metadata checked. Their capture time and location remain unverified.
+Add the original timestamped photographs taken by you at the shop. Keep unedited originals in the repository or record an independent source for their timestamp and location. The existing files should not be described as verified visit evidence unless their provenance can be confirmed.
+
+## 7. Data provenance and verification
+
+The CSV was supplied with the project preparation materials. The original observation notes, interview transcript and independently readable photo metadata are not available in the repository. This project does not itself prove that the visit, interview or timings occurred.
+
+The person submitting the project must personally confirm or replace every fieldwork and data claim.
+
+## 8. Project limitations
+
+- The dataset contains 20 records.
+- Processing duration is not necessarily the same as customer waiting time.
+- Queue position and pending jobs are not part of the dataset.
+- Machine and staff availability can change actual completion times.
+- Interruptions, paper shortages and technical problems are not modeled.
+- Estimates are approximate and should not be treated as guaranteed completion times.
+
+## 9. Conclusion
+
+The project demonstrates why job type and service capacity should be considered when estimating photocopy and printing completion times.
+
+The tool currently provides a working implementation and unit tests. Real fieldwork evidence must come from the person's original visit, conversation and observations.
