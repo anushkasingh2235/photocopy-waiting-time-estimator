@@ -2,6 +2,14 @@
 
 A Python command-line tool estimates queue delay and processing time from recorded job durations.
 
+## Project context
+
+- **Problem:** In a photocopy shop, multiple arrivals make it difficult to give an accurate completion estimate.
+- **Place:** Sharma Photocopy & Printing Centre, Guru Nanak Dev Colony, Bhalswa Dairy, Delhi 110042.
+- **Person:** Rajesh Kumar, identified in project preparation notes as owner and operator.
+- **Project date:** 30–31 December 2026.
+- **Fieldwork:** [Fieldwork notes](fieldwork.md) document the project context and the evidence the submitter must personally verify.
+
 ## Run
 
 Requires Python 3.10 or later. No external packages are needed.
@@ -21,7 +29,7 @@ The queue lists jobs ahead of the target in arrival order. Types are `print`, `p
 
 ## Data and analysis
 
-The supplied table is in `data.csv`. It contains 20 entries spanning 10:00 to 10:45. Processing duration is end time minus start time.
+The table in `data.csv` contains 20 entries spanning 10:00 to 10:45. Processing duration is end time minus start time. The submitter should confirm the collection provenance before presenting the rows as personal field observations.
 
 | Type | Jobs | Mean duration |
 | --- | ---: | ---: |
@@ -37,7 +45,7 @@ The tool calculates median seconds per page for each type and multiplies by the 
 
 ## Limitations
 
-The model assumes linear time per page, interchangeable stations and first-come-first-served scheduling. Binding setup, separate equipment, formatting, breakdowns and priority orders are not modeled. Overlapping service times alone cannot establish customer wait times. The supplied data has not been independently verified.
+The model assumes linear time per page, interchangeable stations and first-come-first-served scheduling. Binding setup, separate equipment, formatting, breakdowns and priority orders are not modeled. Overlapping service times alone cannot establish customer wait times.
 
 ## Results
 
@@ -66,11 +74,3 @@ The recording is 3 minutes 8 seconds.
 - [Reflection](reflection.md)
 - [Shop setup image](photos/shop-setup.jfif)
 - [Printer image](photos/printer.jfif)
-
-## Submission checklist
-
-- Confirm the field notes and data against your original observations. The uploaded images have no readable EXIF capture date.
-- Ensure the reflection was written independently, as required.
-- Export the AI chats used for this project into `ai-chats/`. The chat export was removed from this package at your request.
-- Use your genuine Git history. The assignment asks for five commits spread across the day, beginning with the research decision in the first hour. Do not backdate commits.
-- Publish the repository and email its link to Firai within the deadline.
